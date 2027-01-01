@@ -1,4 +1,4 @@
-# Node.js Backend — Express Auth & Student API
+# Node.js-bakend — Express Auth & Student API
 
 RESTful backend service built with **Node.js**, **Express 5**, **MongoDB**, and **Mongoose**, featuring JWT authentication, bcryptjs password hashing, and protected student CRUD routes.
 
@@ -35,3 +35,6 @@ src/
    ```bash
    npm run dev
    ```
+
+---
+Author: **Muhammad Rashid** ([@rashidkhandev](https://github.com/rashidkhandev))
